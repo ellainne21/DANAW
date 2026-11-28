@@ -1,0 +1,523 @@
+{
+ "tribes": [
+  {
+   "id": "meranaw",
+   "name": "Meranaw",
+   "color": "D4A017",
+   "region": "Lanao del Sur, Lanao del Norte",
+   "desc": "Meranaw people are an indigenous Muslim ethnolinguistic group native in the Lanao provinces in Mindanao. They are known for the Darangen epic, Sarimanok, Okir design, and their Torogan royal house.",
+   "aka": "Maranao · Mranao · M'ranaw · Iranaon (Older)",
+   "population": "~1,800,130",
+   "image": "assets/images/meranaw.png"
+  },
+  {
+   "id": "iranun",
+   "name": "Iranun",
+   "color": "7B1E3A",
+   "region": "North Cotabato",
+   "desc": "Placeholder overview of the Iranun people. Replace with a validated description.",
+   "aka": "Iranon",
+   "image": "assets/images/iranun.jpg"
+  },
+  {
+   "id": "maguindanaon",
+   "name": "Maguindanaon",
+   "color": "2E7D4F",
+   "region": "Maguindanao del Sur, Maguindanao del Norte",
+   "desc": "Placeholder overview of the Maguindanaon people. Replace with a validated description.",
+   "image": "assets/images/maguindanaon.jpg"
+  }
+ ],
+ "entries": [
+  {
+   "id": "m_hist_1",
+   "tribe": "meranaw",
+   "category": "History",
+   "title": "Pat a Pangampong a Ranao",
+   "body": "Traditional four-principality political organization around Lake Lanao, connected through customary law and kinship rather than a single centralized monarch.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "m_lang_1",
+   "tribe": "meranaw",
+   "category": "Language",
+   "title": "Meranaw greetings",
+   "body": "Salam / Assalamu 'Alaykum = Hi/Hello. Mapipiya ka? = How are you? Mapiya a kapipita = Good morning.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "i_hist_1",
+   "tribe": "iranun",
+   "category": "History",
+   "title": "Iranun history (placeholder)",
+   "body": "PLACEHOLDER content.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "g_hist_1",
+   "tribe": "maguindanaon",
+   "category": "History",
+   "title": "Maguindanaon history (placeholder)",
+   "body": "PLACEHOLDER content.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_social_traditions_ph",
+   "tribe": "meranaw",
+   "category": "Social Traditions",
+   "title": "Social Traditions of the Meranaw (placeholder)",
+   "body": "Placeholder text for social traditions of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_literature_ph",
+   "tribe": "meranaw",
+   "category": "Literature",
+   "title": "Literature of the Meranaw (placeholder)",
+   "body": "Placeholder text for literature of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_cuisine_ph",
+   "tribe": "meranaw",
+   "category": "Cuisine",
+   "title": "Cuisine of the Meranaw (placeholder)",
+   "body": "Placeholder text for cuisine of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_music_ph",
+   "tribe": "meranaw",
+   "category": "Music",
+   "title": "Music of the Meranaw (placeholder)",
+   "body": "Placeholder text for music of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_dance_ph",
+   "tribe": "meranaw",
+   "category": "Dance",
+   "title": "Dance of the Meranaw (placeholder)",
+   "body": "Placeholder text for dance of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_textile_ph",
+   "tribe": "meranaw",
+   "category": "Textile",
+   "title": "Textile of the Meranaw (placeholder)",
+   "body": "Placeholder text for textile of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_attire_ph",
+   "tribe": "meranaw",
+   "category": "Attire",
+   "title": "Attire of the Meranaw (placeholder)",
+   "body": "Placeholder text for attire of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_visual_art_ph",
+   "tribe": "meranaw",
+   "category": "Visual Art",
+   "title": "Visual Art of the Meranaw (placeholder)",
+   "body": "Placeholder text for visual art of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "meranaw_architecture_ph",
+   "tribe": "meranaw",
+   "category": "Architecture",
+   "title": "Architecture of the Meranaw (placeholder)",
+   "body": "Placeholder text for architecture of the Meranaw people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_language_ph",
+   "tribe": "iranun",
+   "category": "Language",
+   "title": "Language of the Iranun (placeholder)",
+   "body": "Placeholder text for language of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_social_traditions_ph",
+   "tribe": "iranun",
+   "category": "Social Traditions",
+   "title": "Social Traditions of the Iranun (placeholder)",
+   "body": "Placeholder text for social traditions of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_literature_ph",
+   "tribe": "iranun",
+   "category": "Literature",
+   "title": "Literature of the Iranun (placeholder)",
+   "body": "Placeholder text for literature of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_cuisine_ph",
+   "tribe": "iranun",
+   "category": "Cuisine",
+   "title": "Cuisine of the Iranun (placeholder)",
+   "body": "Placeholder text for cuisine of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_music_ph",
+   "tribe": "iranun",
+   "category": "Music",
+   "title": "Music of the Iranun (placeholder)",
+   "body": "Placeholder text for music of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_dance_ph",
+   "tribe": "iranun",
+   "category": "Dance",
+   "title": "Dance of the Iranun (placeholder)",
+   "body": "Placeholder text for dance of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_textile_ph",
+   "tribe": "iranun",
+   "category": "Textile",
+   "title": "Textile of the Iranun (placeholder)",
+   "body": "Placeholder text for textile of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_attire_ph",
+   "tribe": "iranun",
+   "category": "Attire",
+   "title": "Attire of the Iranun (placeholder)",
+   "body": "Placeholder text for attire of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_visual_art_ph",
+   "tribe": "iranun",
+   "category": "Visual Art",
+   "title": "Visual Art of the Iranun (placeholder)",
+   "body": "Placeholder text for visual art of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "iranun_architecture_ph",
+   "tribe": "iranun",
+   "category": "Architecture",
+   "title": "Architecture of the Iranun (placeholder)",
+   "body": "Placeholder text for architecture of the Iranun people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_language_ph",
+   "tribe": "maguindanaon",
+   "category": "Language",
+   "title": "Language of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for language of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_social_traditions_ph",
+   "tribe": "maguindanaon",
+   "category": "Social Traditions",
+   "title": "Social Traditions of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for social traditions of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_literature_ph",
+   "tribe": "maguindanaon",
+   "category": "Literature",
+   "title": "Literature of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for literature of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_cuisine_ph",
+   "tribe": "maguindanaon",
+   "category": "Cuisine",
+   "title": "Cuisine of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for cuisine of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_music_ph",
+   "tribe": "maguindanaon",
+   "category": "Music",
+   "title": "Music of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for music of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_dance_ph",
+   "tribe": "maguindanaon",
+   "category": "Dance",
+   "title": "Dance of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for dance of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_textile_ph",
+   "tribe": "maguindanaon",
+   "category": "Textile",
+   "title": "Textile of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for textile of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_attire_ph",
+   "tribe": "maguindanaon",
+   "category": "Attire",
+   "title": "Attire of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for attire of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_visual_art_ph",
+   "tribe": "maguindanaon",
+   "category": "Visual Art",
+   "title": "Visual Art of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for visual art of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  },
+  {
+   "id": "maguindanaon_architecture_ph",
+   "tribe": "maguindanaon",
+   "category": "Architecture",
+   "title": "Architecture of the Maguindanaon (placeholder)",
+   "body": "Placeholder text for architecture of the Maguindanaon people. Replace this with source-checked content before release.",
+   "status": "Pending validation",
+   "sources": [
+    "Add citation here"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "tribe": "meranaw",
+   "grp": "Introduction",
+   "english": "Hi/Hello",
+   "native": "Salam/Assalamu 'Alaykum"
+  },
+  {
+   "tribe": "meranaw",
+   "grp": "Introduction",
+   "english": "How are you?",
+   "native": "Mapipiya ka?"
+  },
+  {
+   "tribe": "meranaw",
+   "grp": "Introduction",
+   "english": "Good morning",
+   "native": "Mapiya a kapipita"
+  },
+  {
+   "tribe": "meranaw",
+   "grp": "Introduction",
+   "english": "Good noon",
+   "native": "Mapiya a mautho"
+  },
+  {
+   "tribe": "meranaw",
+   "grp": "Introduction",
+   "english": "Good afternoon",
+   "native": "Mapiya a magabi"
+  },
+  {
+   "tribe": "meranaw",
+   "grp": "Introduction",
+   "english": "Good evening",
+   "native": "Mapiya a gagawie"
+  },
+  {
+   "tribe": "iranun",
+   "grp": "Introduction",
+   "english": "Hello",
+   "native": "(to be added)"
+  },
+  {
+   "tribe": "iranun",
+   "grp": "Introduction",
+   "english": "Good morning",
+   "native": "(to be added)"
+  },
+  {
+   "tribe": "iranun",
+   "grp": "Introduction",
+   "english": "Thank you",
+   "native": "(to be added)"
+  },
+  {
+   "tribe": "maguindanaon",
+   "grp": "Introduction",
+   "english": "Hello",
+   "native": "(to be added)"
+  },
+  {
+   "tribe": "maguindanaon",
+   "grp": "Introduction",
+   "english": "Good morning",
+   "native": "(to be added)"
+  },
+  {
+   "tribe": "maguindanaon",
+   "grp": "Introduction",
+   "english": "Thank you",
+   "native": "(to be added)"
+  }
+ ],
+ "places": [
+  {
+   "name": "Lanao del Sur",
+   "tribe": "meranaw",
+   "lat": 7.9,
+   "lng": 124.3,
+   "radius": 35000,
+   "desc": "Approximate area of the province. Replace with a validated boundary."
+  },
+  {
+   "name": "Lanao del Norte",
+   "tribe": "meranaw",
+   "lat": 8.0,
+   "lng": 123.9,
+   "radius": 30000,
+   "desc": "Approximate area of the province. Replace with a validated boundary."
+  },
+  {
+   "name": "North Cotabato",
+   "tribe": "iranun",
+   "lat": 7.2,
+   "lng": 124.9,
+   "radius": 45000,
+   "desc": "Approximate area of the province. Replace with a validated boundary."
+  },
+  {
+   "name": "Maguindanao del Sur",
+   "tribe": "maguindanaon",
+   "lat": 6.75,
+   "lng": 124.6,
+   "radius": 35000,
+   "desc": "Approximate area of the province. Replace with a validated boundary."
+  },
+  {
+   "name": "Maguindanao del Norte",
+   "tribe": "maguindanaon",
+   "lat": 7.3,
+   "lng": 124.4,
+   "radius": 25000,
+   "desc": "Approximate area of the province. Replace with a validated boundary."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which political organization was centered around Lake Lanao?",
+   "choices": [
+    "Pat a Pangampong a Ranao",
+    "A single centralized monarchy",
+    "A modern province"
+   ],
+   "answer": 0
+  }
+ ]
+}
