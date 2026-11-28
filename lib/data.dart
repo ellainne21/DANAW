@@ -37,7 +37,7 @@ class Repo {
   static final saved = ValueNotifier<Set<String>>({});
   static final recent = ValueNotifier<List<String>>([]);
 
-  static const seedVersion = 7; // bump when danaw.json changes to re-import
+  static const seedVersion = 8; // bump when danaw.json changes to re-import
   static final textScale = ValueNotifier<double>(1.0);
   static final highContrast = ValueNotifier<bool>(false);
   static final player = AudioPlayer();

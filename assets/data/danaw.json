@@ -15,7 +15,7 @@
    "name": "Iranun",
    "color": "7B1E3A",
    "region": "North Cotabato",
-   "desc": "Placeholder overview of the Iranun people. Replace with a validated description.",
+   "desc": "The Iranun (also spelled Iranon or Illanun) are an indigenous Muslim ethnolinguistic group in Mindanao, historically known as skilled seafarers and boat builders. In this app, their communities are listed in North Cotabato.",
    "aka": "Iranon",
    "image": "assets/images/iranun.jpg"
   },
@@ -24,7 +24,7 @@
    "name": "Maguindanaon",
    "color": "2E7D4F",
    "region": "Maguindanao del Sur, Maguindanao del Norte",
-   "desc": "Placeholder overview of the Maguindanaon people. Replace with a validated description.",
+   "desc": "The Maguindanaon are an indigenous Muslim ethnolinguistic group in Mindanao, whose name is commonly translated as \"people of the flood plain.\" They are historically associated with the Sultanate of Maguindanao and are known for kulintang music. In this app, their communities are listed in Maguindanao del Sur and Maguindanao del Norte.",
    "image": "assets/images/maguindanaon.jpg"
   }
  ],
