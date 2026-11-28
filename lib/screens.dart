@@ -270,7 +270,7 @@ class _WordsState extends State<WordsCard> {
             Expanded(flex: 2, child: Text('English', style: TextStyle(fontWeight: FontWeight.bold))), Expanded(flex: 3, child: Text('Native', style: TextStyle(fontWeight: FontWeight.bold))), SizedBox(width: 40)])),
           for (final r in rows) Container(padding: const EdgeInsets.symmetric(horizontal: 12), decoration: const BoxDecoration(border: Border(top: BorderSide(color: Colors.black12))),
               child: Row(children: [Expanded(flex: 2, child: Text(r.english)), Expanded(flex: 3, child: Text(r.native, style: const TextStyle(fontWeight: FontWeight.bold))),
-                SizedBox(width: 40, child: IconButton(icon: const Icon(Icons.volume_up, size: 20), tooltip: 'Play pronunciation', onPressed: r.audio == null ? null : () => playAudio(c, r.audio!)))])),
+                SizedBox(width: 40, child: r.audio == null ? null : IconButton(icon: const Icon(Icons.volume_up, size: 20), tooltip: 'Play pronunciation', onPressed: () => playAudio(c, r.audio!)))])),
         ]));
   }
 }
