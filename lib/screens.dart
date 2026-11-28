@@ -267,9 +267,9 @@ class _WordsState extends State<WordsCard> {
           SingleChildScrollView(scrollDirection: Axis.horizontal, padding: const EdgeInsets.all(12), child: Row(children: [for (final x in groups)
             Padding(padding: const EdgeInsets.only(right: 8), child: ChoiceChip(label: Text(x), selected: x == g, onSelected: (_) => setState(() => g = x)))])),
           Container(color: cream, padding: const EdgeInsets.all(12), child: const Row(children: [
-            Expanded(flex: 2, child: Text('English', style: TextStyle(fontWeight: FontWeight.bold))), Expanded(flex: 3, child: Text('Native', style: TextStyle(fontWeight: FontWeight.bold))), SizedBox(width: 40)])),
-          for (final r in rows) Container(padding: const EdgeInsets.symmetric(horizontal: 12), decoration: const BoxDecoration(border: Border(top: BorderSide(color: Colors.black12))),
-              child: Row(children: [Expanded(flex: 2, child: Text(r.english)), Expanded(flex: 3, child: Text(r.native, style: const TextStyle(fontWeight: FontWeight.bold))),
+            Expanded(flex: 2, child: Padding(padding: EdgeInsets.only(right: 20), child: Text('English', style: TextStyle(fontWeight: FontWeight.bold)))), Expanded(flex: 3, child: Text('Native', style: TextStyle(fontWeight: FontWeight.bold))), SizedBox(width: 40)])),
+          for (final r in rows) Container(padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10), decoration: const BoxDecoration(border: Border(top: BorderSide(color: Colors.black12))),
+              child: Row(children: [Expanded(flex: 2, child: Padding(padding: const EdgeInsets.only(right: 20), child: Text(r.english))), Expanded(flex: 3, child: Text(r.native, style: const TextStyle(fontWeight: FontWeight.bold))),
                 SizedBox(width: 40, child: r.audio == null ? null : IconButton(icon: const Icon(Icons.volume_up, size: 20), tooltip: 'Play pronunciation', onPressed: () => playAudio(c, r.audio!)))])),
         ]));
   }
