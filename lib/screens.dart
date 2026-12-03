@@ -166,7 +166,7 @@ class EntryTile extends StatelessWidget {
   @override
   Widget build(BuildContext c) => Card(color: Colors.white, elevation: 2, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)), child: ListTile(
       title: Text(e.title), subtitle: Text('${Repo.tribe(e.tribe).name} · ${e.category}'),
-      trailing: Icon(e.validated ? Icons.verified : Icons.pending, color: e.validated ? green : Colors.orange),
+      trailing: e.validated ? const Icon(Icons.verified, color: green) : null,
       onTap: () => go(c, EntryPage(e))));
 }
 
@@ -239,7 +239,7 @@ class _EntryState extends State<EntryPage> {
         whiteCard(Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(e.title.toUpperCase(), style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: t.color)),
           const SizedBox(height: 8),
-          Chip(avatar: Icon(e.validated ? Icons.verified : Icons.pending, color: e.validated ? green : Colors.orange), label: Text(e.status)),
+          if (e.validated) Chip(avatar: const Icon(Icons.verified, color: green), label: Text(e.status)),
           if (e.image != null) ...[const SizedBox(height: 8), ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.asset(e.image!, errorBuilder: (_, __, ___) => const SizedBox.shrink())),
             if (e.credit != null) Text('Photo: ${e.credit}', style: const TextStyle(fontSize: 11))],
           const SizedBox(height: 8), Text(e.body, style: const TextStyle(fontSize: 15, height: 1.4)),
@@ -296,7 +296,7 @@ class _CmpState extends State<ComparePage> {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(e.title, style: const TextStyle(fontWeight: FontWeight.bold)), const SizedBox(height: 4),
                   Text(e.body, style: const TextStyle(fontSize: 13, height: 1.35)), const SizedBox(height: 4),
-                  Text(e.status, style: const TextStyle(fontSize: 11, fontStyle: FontStyle.italic))]))),
+                  if (e.validated) Text(e.status, style: const TextStyle(fontSize: 11, fontStyle: FontStyle.italic))]))),
           ])),
         ]),
       );
@@ -362,3 +362,4 @@ class SettingsPage extends StatelessWidget {
         }),
       ]));
 }
+
